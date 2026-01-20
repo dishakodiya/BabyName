@@ -1,0 +1,90 @@
+﻿
+
+@model themebabyname.Areas.Admin.Models.BabyName
+
+@{
+    ViewData["Title"] = Model.NameId == 0 ? "Add Baby Name" : "Edit Baby Name";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container">
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Add or update baby name details with category and religion</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Form Card -->
+    <div class="admin-table-card">
+        <div style="padding: 40px;">
+            <form asp-action="BabyNameAddEdit" method="post" class="category-form">
+                @Html.ValidationSummary(true, "", new { @class = "validation-summary" })
+
+                <input type="hidden" asp-for="NameId" />
+                <input type="hidden" asp-for="Created" />
+                <input type="hidden" asp-for="UserId" />
+
+                <div class="form-group">
+                    <label asp-for="Name" class="form-label"></label>
+                    <input asp-for="Name" class="form-input" placeholder="Enter baby name" />
+                    <span asp-validation-for="Name" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Meaning" class="form-label"></label>
+                    <input asp-for="Meaning" class="form-input" placeholder="Enter meaning" />
+                    <span asp-validation-for="Meaning" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="GenderName" class="form-label"></label>
+                    @* <input asp-for="GenderName" class="form-input" placeholder="Enter gender" /> *@
+                    <select asp-for="GenderName" class="form-select">
+                        <option value="">-- Select gender --</option>
+                        <option value="Girl">Girl</option>
+                        <option value="Boy">Boy</option>
+                        <option value="Unisex">Unisex</option>
+
+                    </select>
+                    <span asp-validation-for="GenderName" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="ReligionId" class="form-label">Religion</label>
+                    <select asp-for="ReligionId" class="form-select" asp-items="ViewBag.ReligionList">
+                        <option value="">-- Select Religion --</option>
+                    </select>
+                    <span asp-validation-for="ReligionId" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="CategoryId" class="form-label">Category</label>
+                    <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.CategoryList">
+                        <option value="">-- Select Category --</option>
+                    </select>
+                    <span asp-validation-for="CategoryId" class="field-validation-error"></span>
+                </div>
+
+                @* <div class="form-group">
+                    <label asp-for="UserId" class="form-label">User</label>
+                    <select asp-for="UserId" class="form-select" asp-items="ViewBag.UserList">
+                        <option value="">-- Select User --</option>
+                    </select>
+                    <span asp-validation-for="UserId" class="field-validation-error"></span>
+                </div> *@
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Save</button>
+                    <a asp-action="BabyNameList" class="btn-cancel">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

@@ -1,0 +1,59 @@
+﻿@model themebabyname.Areas.Admin.Models.User
+@{
+    ViewData["Title"] = Model.UserId == 0 ? "Add User" : "Edit User";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+@* <h2>@ViewData["Title"]</h2> *@
+
+<div class="container">
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage and organize User</p>
+            </div>
+        </div>
+    </div>
+    <!-- Form Card -->
+    <div class="admin-table-card">
+        <div style="padding: 40px;">
+            <form asp-action="UserAddEdit" method="post" class="category-form">
+                @Html.ValidationSummary(true, "", new { @class = "text-denger" })
+
+                <input type="hidden" name="UserId" value="@(Model.UserId ?? 0)" />
+                <input type="hidden" name="Created" value="@Model.Created?.ToString("yyyy-MM-dd")" />
+
+                <div class="form-group">
+                    <label asp-for="UserName" class="form-label"></label>
+                    <input asp-for="UserName" class="form-input" placeholder="Enter User name" />
+                    <span asp-validation-for="UserName" class="field-validation-error"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Password" class="form-label"></label>
+                    <input asp-for="Password" class="form-input" placeholder="Enter Password" />
+                    <span asp-validation-for="Password" class="field-validation-error"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Role" class="form-label"></label>
+                    <input asp-for="Role" class="form-input" placeholder="Enter User Role" />
+                    <span asp-validation-for="Role" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Save</button>
+                    <a asp-action="UserList" class="btn-cancel">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,206 @@
+﻿@model List<ZodiacSign>
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Zodiac Sign";
+}
+
+<div class="container">
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-modern">
+            <i class="fas fa-exclamation-circle"></i>
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-modern">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">organize ZodiacSign in the system</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="zodiac-table-card">
+    <div class="name-cards-grid">
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-fire zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Aries</h3>
+                    <p class="zodiac-card-date">A, L, E</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-leaf zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title" >Taurus</h3>
+                    <p class="zodiac-card-date">B, V, U</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-wind zodiac-logo"></i>
+                </div>
+                 <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Gemini</h3>
+                    <p class="zodiac-card-date">K, CHH, GH, Q, C</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-water zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Cancer</h3>
+                    <p class="zodiac-card-date">H, DD, Y</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-sun zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Leo</h3>
+                    <p class="zodiac-card-date">M, TT</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-seedling zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Virgo</h3>
+                    <p class="zodiac-card-date">P, TTHH, N, TH</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-scale-balanced zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Libra</h3>
+                    <p class="zodiac-card-date">R, T</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-spider zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Scorpio</h3>
+                    <p class="zodiac-card-date">N, Y</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-cloud-arrow-up zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Sagittarius</h3>
+                    <p class="zodiac-card-date">BH, F, DH</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-mountain zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Capricorn</h3>
+                    <p class="zodiac-card-date">KH, J</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-water-ladder zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Aquarius</h3>
+                    <p class="zodiac-card-date">G, S, Sh</p>
+                </div>
+            </div>
+            <div class="zodiac-card">
+                <div class="zodiac-logo-container">
+                    <i class="fa-solid fa-fish zodiac-logo"></i>
+                </div>
+                <div class="zodiac-card-info">
+                    <h3 class="zodiac-card-title">Pisces</h3>
+                    <p class="zodiac-card-date">D, CH, Z, TH</p>
+                </div>
+            </div>
+    </div>
+    </div>
+
+
+
+     <!-- Table Section -->
+    <div class="admin-table-card">
+        @* <a href="@Url.Action("ZodiacSignAddEdit", "ZodiacSign")" class="btn btn-sm btn-warning">Add</a> *@
+
+    @if (Model != null && Model.Any())
+    {
+        <table class="table table-bordered table-hover">
+            <thead class="thead-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Image</th>
+                    <th>Element</th>
+                    <th>User</th>
+                    <th>Created</th>
+                    <th>Modified</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    int count = 1;
+                }
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@count</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(item.ImageUrl))
+                            {
+                                <img src="@Url.Content("https://localhost:7205/" + item.ImageUrl)" alt="Image" width="60" height="60" style="object-fit: cover; border-radius: 6px;" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">No Image</span>
+                            }
+                        </td>
+                        <td>@item.Element</td>
+                        <td>@item.UserId</td>
+                        <td>@item.Created?.ToShortDateString()</td>
+                        <td>@item.Modified?.ToShortDateString()</td>
+                        <td>
+                            <a href="@Url.Action("ZodiacSignAddEdit", "ZodiacSign", new { id = item.ZodiacSignId })" class="btn btn-sm btn-warning">Edit</a>
+                            <a href="@Url.Action("ZodiacSignDelete", "ZodiacSign", new { id = item.ZodiacSignId })" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure to delete?')">Delete</a>
+                        </td>
+                    </tr>
+                    count++;
+                }
+            </tbody>
+        </table>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    No zodiac signs found.
+                </div>
+            }
+       
+    </div> 
+</div>

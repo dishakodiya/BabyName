@@ -1,0 +1,311 @@
+﻿@{
+    ViewData["Title"] = "User Management";
+}
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+
+}
+<div class="container mt-4">
+    <h2 class="mb-4">Manage Users (AJAX + API)</h2>
+
+    <!-- User Form -->
+    <form id="userForm" class="row g-3" enctype="multipart/form-data">
+        <input type="hidden" id="UserId" name="UserId" />
+
+        <div class="col-md-4">
+            <label for="UserName" class="form-label">User Name</label>
+            <input type="text" id="UserName" name="UserName" class="form-control" required />
+        </div>
+        <div class="col-md-4">
+            <label for="Password" class="form-label">Password</label>
+            <input type="password" id="Password" name="Password" class="form-control" required />
+        </div>
+        <div class="col-md-4">
+            <label for="Role" class="form-label">Role</label>
+            <select id="Role" name="Role" class="form-select" required>
+                <option value="">Select Role</option>
+                <option value="admin">Admin</option>
+                <option value="user">User</option>
+            </select>
+        </div>
+
+
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">Save</button>
+            <button type="button" class="btn btn-secondary" onclick="resetUserForm()">Reset</button>
+        </div>
+    </form>
+
+    <hr class="my-4" />
+
+    <!-- User Table -->
+    <table class="table table-bordered table-striped" id="userTable">
+        <thead class="table-dark">
+            <tr>
+                <th>User ID</th>
+                <th>User Name</th>
+                <th>Role</th>
+                @* <th>Created</th>
+                <th>Modified</th> *@
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        const userApiUrl = "https://localhost:7205/api/User";
+
+        $(document).ready(function () {
+            loadUsers();
+
+            // Insert / Update
+            $("#userForm").submit(function (e) {
+                e.preventDefault();
+
+                // Build plain object from form values
+                let userId = $("#UserId").val();
+                let userData = {
+                    userId: userId ? parseInt(userId) : 0,
+                    userName: $("#UserName").val(),
+                    password: $("#Password").val(),
+                    role: $("#Role").val()
+                };
+                console.log(userData);
+
+                if (userId) {
+                    // Update
+                    $.ajax({
+                        url: `${userApiUrl}/${userId}`,
+                        type: "PUT",
+                        data: JSON.stringify(userData),
+                        contentType: "application/json",
+                        success: function () {
+                            alert("User updated!");
+                            resetUserForm();
+                            loadUsers();
+                        },
+                        error: function (xhr) {
+                            console.error("Update error:", xhr.responseText);
+                            alert("Error updating user!");
+                        }
+                    });
+                } else {
+                    // Insert
+                    $.ajax({
+                        url: userApiUrl,
+                        type: "POST",
+                        data: JSON.stringify(userData),
+                        contentType: "application/json",
+                        success: function () {
+                            alert("User added!");
+                            resetUserForm();
+                            loadUsers();
+                        },
+                        error: function (xhr) {
+                            console.error("Insert error:", xhr.responseText);
+                            alert("Error adding user!");
+                        }
+                    });
+                }
+            });
+        });
+
+        // Load all users
+        function loadUsers() {
+            $.get(userApiUrl, function (data) {
+                let rows = "";
+                $.each(data, function (i, item) {
+                    rows += `
+                        <tr>
+                            <td>${item.userId}</td>
+                            <td>${item.userName}</td>
+                            <td>${item.role}</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning" onclick="editUser(${item.userId})">Edit</button>
+                                <button class="btn btn-sm btn-danger" onclick="deleteUser(${item.userId})">Delete</button>
+                            </td>
+                        </tr>`;
+                });
+                $("#userTable tbody").html(rows);
+            }).fail(function (xhr) {
+                console.error("Load users error:", xhr.responseText);
+                alert("Failed to load users.");
+            });
+        }
+
+        // Edit user
+        function editUser(id) {
+            $.get(`${userApiUrl}/${id}`, function (data) {
+                $("#UserId").val(data.userId);
+                $("#UserName").val(data.userName);
+                $("#Password").val(data.password);
+                $("#Role").val(data.role);
+            }).fail(function (xhr) {
+                console.error("Edit error:", xhr.responseText);
+            });
+        }
+
+        // Delete user
+        function deleteUser(id) {
+            if (confirm("Are you sure?")) {
+                $.ajax({
+                    url: `${userApiUrl}/${id}`,
+                    type: "DELETE",
+                    success: function () {
+                        alert("Deleted successfully!");
+                        loadUsers();
+                    },
+                    error: function (xhr) {
+                        console.error("Delete error:", xhr.responseText);
+                        alert("Error deleting user!");
+                    }
+                });
+            }
+        }
+
+        // Reset form
+        function resetUserForm() {
+            $("#UserId").val("");
+            $("#userForm")[0].reset();
+        }
+    </script>
+}
+
+@* @section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        const userApiUrl = "https://localhost:7205/api/User";
+
+        $(document).ready(function () {
+            loadUsers();
+
+            // Insert / Update
+            $("#userForm").submit(function (e) {
+                e.preventDefault();
+                        let data = {
+            userName: $("#UserName").val(),
+            password: $("#Password").val(),
+            role: $("#Role").val()
+        };
+                let formData = new FormData(this);
+                console.log(formData);
+                let userId = $("#UserId").val();
+
+                if (userId) {
+                    // Update
+                    $.ajax({
+                        url: userApiUrl + "/" + userId,
+                        type: "PUT",
+                        data: formData,
+                        processData: false,
+                        contentType: false,
+                        success: function () {
+                            alert("User updated!");
+                            resetUserForm();
+                            loadUsers();
+                        },
+                        error: function (xhr) {
+                            console.error("Update error:", xhr.responseText);
+                            alert("Error updating user!");
+                        }
+                    });
+                } else {
+                    // Insert
+                    $.ajax({
+                        url: userApiUrl,
+                        type: "POST",
+                        data: JSON.stringify(formData),
+                        processData: false,
+                        contentType: 'application/json',
+                        success: function () {
+                            alert("User added!");
+                            resetUserForm();
+                            loadUsers();
+                        },
+                        error: function (xhr) {
+                            console.error("Insert error:", xhr.responseText);
+                            alert("Error adding user!");
+                        }
+                    });
+                }
+            });
+        });
+
+        // Load all users
+        function loadUsers() {
+            $.get(userApiUrl, function (data) {
+                let rows = "";
+                $.each(data, function (i, item) {
+                    rows += `
+                        <tr>
+                            <td>${item.userId}</td>
+                            <td>${item.userName}</td>
+                            <td>${item.role}</td>
+                            <td>${item.created ? item.created.split('T')[0] : ""}</td>
+                            <td>${item.modified ? item.modified.split('T')[0] : ""}</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning" onclick="editUser(${item.userId})">Edit</button>
+                                <button class="btn btn-sm btn-danger" onclick="deleteUser(${item.userId})">Delete</button>
+                            </td>
+                        </tr>`;
+                });
+                $("#userTable tbody").html(rows);
+            }).fail(function (xhr) {
+                console.error("Load users error:", xhr.responseText);
+                alert("Failed to load users.");
+            });
+        }
+
+        // Edit user
+        function editUser(id) {
+            $.get(userApiUrl + "/" + id, function (data) {
+                $("#UserId").val(data.userId);
+                $("#UserName").val(data.userName);
+                $("#Password").val(data.password);
+            }).fail(function (xhr) {
+                console.error("Edit error:", xhr.responseText);
+            });
+        }
+
+        // Delete user
+        function deleteUser(id) {
+            if (confirm("Are you sure?")) {
+                $.ajax({
+                    url: userApiUrl + "/" + id,
+                    type: "DELETE",
+                    success: function () {
+                        alert("Deleted successfully!");
+                        loadUsers();
+                    },
+                    error: function (xhr) {
+                        console.error("Delete error:", xhr.responseText);
+                        alert("Error deleting user!");
+                    }
+                });
+            }
+        }
+
+        // Reset form
+        function resetUserForm() {
+            $("#UserId").val("");
+            $("#userForm")[0].reset();
+            // $("#UserImagePreview").hide().attr("src", "");
+        }
+
+        // Preview uploaded image instantly
+        // function previewUserImage(event) {
+        //     const reader = new FileReader();
+        //     reader.onload = function () {
+        //         const output = document.getElementById('UserImagePreview');
+        //         output.src = reader.result;
+        //         output.style.display = "block";
+        //     };
+        //     reader.readAsDataURL(event.target.files[0]);
+        // }
+    </script>
+} *@

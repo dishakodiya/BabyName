@@ -1,0 +1,115 @@
+﻿@model themebabyname.Areas.Admin.Models.Dashboard
+
+@{
+    ViewBag.Title = "Admin Dashboard";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";  // Using custom layout
+}
+@* <h2>Welcome to Admin Area</h2> *@
+<div class="container">
+
+<div class="admin-header-card">
+    <div class="header-content">
+        <div class="header-text">
+            <h2 class="page-title">Admin Dashboard</h2>
+            <p class="page-description">Overview of your BabyName Hub data.</p>
+        </div>
+    </div>
+</div>
+
+<div class="stats-grid" style="margin-left:-19px; margin-block-start:55px; margin-right:-19px; margin-block-end:-20px;">
+    <div class="stat-card">
+        <h3 class="stat-title">Total Baby Names</h3>
+            <p class="stat-number stat-red" id="total-names-count">@Model.BabyNameCount</p>
+    </div>
+    <div class="stat-card">
+        <h3 class="stat-title">Total Categories</h3>
+        <p class="stat-number stat-red" id="total-categories-count">@Model.CategoryCount</p>
+    </div>
+    <div class="stat-card">
+        <h3 class="stat-title">Total Religions</h3>
+        <p class="stat-number stat-red" id="total-religions-count">@Model.ReligionCount</p>
+    </div>
+    <div class="stat-card">
+        <h3 class="stat-title">Total Users</h3>
+            <p class="stat-number stat-red" id="total-users-count">@Model.UserCount</p>
+    </div>
+</div>
+
+
+    <div class="admin-table-card" style="margin-left:-19px;">
+    <div style="padding: 24px;">
+        <h3 class="stat-title" style="margin-bottom: -35px;">Recent Baby Name </h3>
+
+            <div class="admin-table-card">
+                @if (Model.BabyNames != null && Model.BabyNames.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Meaning</th>
+                                    <th>Gender</th>
+                                    <th>Religion</th>
+                                    <th>Category</th>
+                                    <th>User</th>
+                                    <th>Created</th>
+                                    <th>Modified</th>
+                                    @* <th class="actions-column">Actions</th> *@
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.BabyNames)
+                                {
+                                    <tr>
+                                        <td class="name-column">@item.Name</td>
+                                        <td class="user-column">@item.Meaning</td>
+                                        <td class="name-column">@item.GenderName</td>
+                                        <td class="user-column">@item.Religion</td>
+                                        <td class="user-column">@item.CategoryName</td>
+                                        <td class="user-column">@item.UserName</td>
+                                        <td class="date-column">@item.Created?.ToShortDateString()</td>
+                                        <td class="date-column">@item.Modified?.ToShortDateString()</td>
+                                        @* <td class="actions-column">
+                                            <div class="action-buttons">
+                                                <a asp-action="BabyNameAddEdit" asp-route-id="@item.NameId" class="btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </a>
+                                                <a href="/Admin/BabyName/BabyNameDelete/@item.NameId"
+                                                   class="btn-delete btn-danger"
+                                                   data-id="@item.NameId"
+                                                   data-name="@item.Name">
+                                                    <i class="fas fa-trash"></i> Delete
+                                                </a>
+
+                                            </div>
+                                        </td> *@
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <div class="empty-icon">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <h3 class="empty-title">@ViewData["Title"]</h3>
+                        <p class="empty-description">No baby names found. Start by adding a new one.</p>
+                        <a asp-action="BabyNameAddEdit" class="btn-add-first">
+                            Add Your First
+                        </a>
+                    </div>
+                }
+            </div>
+            @* <p class="empty-description">Admin actions will appear here to provide an audit trail.</p> *@
+        </div>
+    </div>
+</div>
+
+@* </div> *@
+
+

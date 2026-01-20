@@ -1,0 +1,842 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Babyname 2\\themebabyname\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\horoscope.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\wwwroot\\css\\horoscope.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\categorieweisnamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\categorieweisnamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\school\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\school\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\category\\categoryaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\category\\categoryaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\category\\categorielist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\category\\categorielist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\schoolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\schoolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\home\\favorites.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\home\\favorites.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\models\\favoritebabyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\models\\favoritebabyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\zodiacsigncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\zodiacsigncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\religionsweisnamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\religionsweisnamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\religioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\religioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\login\\useraddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\login\\useraddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\user\\useraddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\user\\useraddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\user\\userlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\user\\userlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\babynamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\babynamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\controllers\\ajxusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\controllers\\ajxusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\models\\zodiacsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\models\\zodiacsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\babyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\babyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\babyname\\babynamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\babyname\\babynamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\models\\indexmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\models\\indexmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\controllers\\zodiacsigncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\controllers\\zodiacsigncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\categorieweisname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\categorieweisname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\babyname\\babynameaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\babyname\\babynameaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\paginatedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\paginatedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\zodiacsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\zodiacsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\zodiacsign\\zodiacsignlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\zodiacsign\\zodiacsignlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\religionsweisname\\religionsweisnamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\religionsweisname\\religionsweisnamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\categorieweisname\\categorieweisnamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\categorieweisname\\categorieweisnamelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\religion\\religionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\religion\\religionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\religion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\religion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\models\\reducerattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\models\\reducerattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\horoscope\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\horoscope\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\controllers\\horoscopecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\controllers\\horoscopecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\ajxuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\ajxuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|d:\\babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E02F912C-FACB-449A-950A-5780ADBFBC62}|themebabyname\\themebabyname.csproj|solutionrelative:themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ZodiacSign.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\ZodiacSign.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Models\\ZodiacSign.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\ZodiacSign.cs",
+              "RelativeToolTip": "themebabyname\\Models\\ZodiacSign.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T02:41:11.954Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "horoscope.css",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\horoscope.css",
+              "RelativeDocumentMoniker": "themebabyname\\wwwroot\\css\\horoscope.css",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\horoscope.css",
+              "RelativeToolTip": "themebabyname\\wwwroot\\css\\horoscope.css",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-06T03:46:44.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\School\\Index.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\School\\Index.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\School\\Index.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\School\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T13:38:17.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SchoolController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\SchoolController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\SchoolController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\SchoolController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\SchoolController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:38:04.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:55:28.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "themebabyname\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAQwHwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:46:07.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "themebabyname\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "themebabyname\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAsGAAAAAAAAAAAAAEcBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-07T15:59:20.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategorieWeisNameController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\CategorieWeisNameController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\CategorieWeisNameController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\CategorieWeisNameController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\CategorieWeisNameController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwDUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:54:51.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryAddEdit.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Category\\CategoryAddEdit.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\Category\\CategoryAddEdit.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Category\\CategoryAddEdit.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\Category\\CategoryAddEdit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T13:39:03.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategorieList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Category\\CategorieList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\Category\\CategorieList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Category\\CategorieList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\Category\\CategorieList.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T02:46:33.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAmwC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:59:23.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FavoriteBabyName.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\FavoriteBabyName.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Models\\FavoriteBabyName.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\FavoriteBabyName.cs",
+              "RelativeToolTip": "themebabyname\\Models\\FavoriteBabyName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T02:41:58.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Favorites.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Home\\Favorites.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Home\\Favorites.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Home\\Favorites.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Home\\Favorites.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:57:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAgwBMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:02:58.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:52:58.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ZodiacSignController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ZodiacSignController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\ZodiacSignController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ZodiacSignController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\ZodiacSignController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:54:17.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAuwBUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:02:22.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReligionsWeisNameController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ReligionsWeisNameController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\ReligionsWeisNameController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ReligionsWeisNameController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\ReligionsWeisNameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:57:43.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReligionController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ReligionController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\ReligionController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\ReligionController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\ReligionController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwFsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T03:02:28.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserAddEdit.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Login\\UserAddEdit.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Login\\UserAddEdit.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Login\\UserAddEdit.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Login\\UserAddEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T07:23:57.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\User.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\User.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\User.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:28.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "themebabyname\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAswC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:02:54.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserAddEdit.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\User\\UserAddEdit.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\User\\UserAddEdit.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\User\\UserAddEdit.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\User\\UserAddEdit.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T05:00:27.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\User\\UserList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\User\\UserList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\User\\UserList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\User\\UserList.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T05:00:30.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Login\\Login.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T14:03:42.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BabyNameController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\BabyNameController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\BabyNameController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\BabyNameController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\BabyNameController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwLQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:44:34.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AjxUserController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\AjxUserController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Controllers\\AjxUserController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Controllers\\AjxUserController.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Controllers\\AjxUserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:16:28.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BabyName.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\BabyName.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\BabyName.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\BabyName.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\BabyName.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA1wB4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:09.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BabyNameList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameList.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T14:39:02.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IndexModel.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\IndexModel.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Models\\IndexModel.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Models\\IndexModel.cs",
+              "RelativeToolTip": "themebabyname\\Models\\IndexModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T02:41:15.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ZodiacSignController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\ZodiacSignController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Controllers\\ZodiacSignController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\ZodiacSignController.cs",
+              "RelativeToolTip": "themebabyname\\Controllers\\ZodiacSignController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:28:44.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategorieWeisName.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\CategorieWeisName.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\CategorieWeisName.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\CategorieWeisName.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\CategorieWeisName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:23.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PaginatedResponse.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\PaginatedResponse.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\PaginatedResponse.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\PaginatedResponse.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\PaginatedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T05:04:01.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BabyNameAddEdit.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameAddEdit.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameAddEdit.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameAddEdit.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\BabyName\\BabyNameAddEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T09:26:19.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ZodiacSign.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\ZodiacSign.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\ZodiacSign.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\ZodiacSign.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\ZodiacSign.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:35:42.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ZodiacSignList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\ZodiacSign\\ZodiacSignList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\ZodiacSign\\ZodiacSignList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\ZodiacSign\\ZodiacSignList.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\ZodiacSign\\ZodiacSignList.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T19:27:00.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ReligionsWeisNameList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\ReligionsWeisName\\ReligionsWeisNameList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\ReligionsWeisName\\ReligionsWeisNameList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\ReligionsWeisName\\ReligionsWeisNameList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\ReligionsWeisName\\ReligionsWeisNameList.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T17:48:53.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CategorieWeisNameList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\CategorieWeisName\\CategorieWeisNameList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\CategorieWeisName\\CategorieWeisNameList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\CategorieWeisName\\CategorieWeisNameList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\CategorieWeisName\\CategorieWeisNameList.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T17:49:31.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ReligionList.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Religion\\ReligionList.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\Religion\\ReligionList.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Religion\\ReligionList.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\Religion\\ReligionList.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAE4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T03:17:05.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\Category.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Category.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:46.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Religion.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Religion.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\Religion.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Religion.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\Religion.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:33.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReducerAttribute.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\ReducerAttribute.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\ReducerAttribute.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\ReducerAttribute.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\ReducerAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:38.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Dashboard.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Models\\Dashboard.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Models\\Dashboard.cs",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Models\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:42:43.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Horoscope\\Index.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Horoscope\\Index.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Horoscope\\Index.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Horoscope\\Index.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAHEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T18:31:14.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HoroscopeController.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\HoroscopeController.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Controllers\\HoroscopeController.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Controllers\\HoroscopeController.cs",
+              "RelativeToolTip": "themebabyname\\Controllers\\HoroscopeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T02:45:33.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\AjxUser\\Index.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\AjxUser\\Index.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\AjxUser\\Index.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\AjxUser\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T05:08:15.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "themebabyname\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T05:03:38.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "themebabyname\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "themebabyname\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T16:15:17.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\Program.cs",
+              "RelativeDocumentMoniker": "themebabyname\\Program.cs",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\Program.cs",
+              "RelativeToolTip": "themebabyname\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T02:39:22.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "myscript.js",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js",
+              "RelativeDocumentMoniker": "themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js",
+              "RelativeToolTip": "themebabyname\\wwwroot\\lib\\sweetalert\\myscript.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-07T16:11:25.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "sweetalert.all.min.js",
+              "DocumentMoniker": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js",
+              "RelativeDocumentMoniker": "themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js",
+              "ToolTip": "D:\\Babyname 2\\themebabyname\\themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js",
+              "RelativeToolTip": "themebabyname\\wwwroot\\lib\\sweetalert\\sweetalert.all.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-09T10:05:58.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

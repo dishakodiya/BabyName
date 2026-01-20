@@ -1,0 +1,58 @@
+﻿@model themebabyname.Models.ZodiacSign
+
+@{
+    ViewData["Title"] = Model.ZodiacSignId == 0 ? "Add New Zodiac Sign" : "Edit Zodiac Sign";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm p-4">
+        <h2 class="card-title text-center mb-4">@ViewData["Title"]</h2>
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+        }
+
+        <form asp-action="ZodiacSignAddEdit" asp-controller="ZodiacSign" method="post" enctype="multipart/form-data">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <input type="hidden" asp-for="ZodiacSignId" />
+
+            <div class="mb-3">
+                <label asp-for="Element" class="form-label"></label>
+                <input asp-for="Element" class="form-control" />
+                <span asp-validation-for="Element" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Image" class="form-label">Upload Image</label>
+                <input asp-for="Image" type="file" class="form-control" />
+                <span asp-validation-for="Image" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="UserId" class="form-label">User</label>
+                <input asp-for="UserId" type="text" class="form-control" />
+
+                @* <select asp-for="UserId" class="form-select" asp-items="ViewBag.UserList">
+                    <option value="">-- Select User --</option>
+                </select> *@
+                <span asp-validation-for="UserId" class="text-danger"></span>
+            </div>
+
+
+            @if (!string.IsNullOrEmpty(Model.ImageUrl))
+            {
+                <div class="mb-3">
+                    <label class="form-label">Current Image</label><br />
+                    <img src="@Url.Content(Model.ImageUrl)" alt="Zodiac Sign Image" width="120" height="120" class="img-thumbnail" />
+                    <input type="hidden" asp-for="ImageUrl" />
+                </div>
+            }
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                <button type="submit" class="btn btn-primary me-md-2">@((Model.ZodiacSignId == 0) ? "Add" : "Update")</button>
+                <a asp-action="ZodiacSignList" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,134 @@
+﻿
+@model themebabyname.Areas.Admin.Models.PaginatedResponse<themebabyname.Areas.Admin.Models.User>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "User List";
+}
+
+<div class="container">
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-modern">
+            <i class="fas fa-exclamation-circle"></i>
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-modern">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage and organize Users</p>
+            </div>
+            <a asp-action="UserAddEdit" asp-controller="User" class="btn-add-new">
+                <i class="fas fa-plus"></i>
+                Add New User
+            </a>
+        </div>
+    </div>
+
+    <!-- Table Section -->
+    <div class="admin-table-card">
+        @if (Model?.Data != null && Model.Data.Any())
+        {
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>User Name</th>
+                            <th>Password</th>
+                            <th>Role</th>
+                            <th>Created Date</th>
+                            <th>Modified Date</th>
+                            <th class="actions-column">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Data)
+                        {
+                            <tr>
+                                <td class="id-column">@item.UserId</td>
+                                <td class="name-column" style="color:dimgrey;">@item.UserName</td>
+                                <td class="user-column">@item.Password</td>
+                                <td class="user-column">@item.Role</td>
+                                <td class="date-column">@item.Created?.ToString("yyyy-MM-dd")</td>
+                                <td class="date-column">@item.Modified?.ToString("yyyy-MM-dd")</td>
+                                <td class="actions-column">
+                                    <div class="action-buttons">
+                                        <a asp-action="UserAddEdit" asp-route-id="@item.UserId" class="btn-edit">
+                                            <i class="fas fa-edit"></i> Edit
+                                        </a>
+                                        <a asp-action="UserDelete" asp-route-id="@item.UserId" class="btn-delete"
+                                           onclick="return confirm('Are you sure you want to delete &quot;@item.UserName&quot;?');">
+                                            <i class="fas fa-trash"></i> Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination Section -->
+            @if (Model.TotalPages > 1)
+            {
+                <nav aria-label="User pagination">
+                    <ul class="pagination">
+                        <li class="page-item @(Model.Page == 1 ? "disabled" : "")">
+                            <a class="page-link" asp-action="UserList" asp-route-page="@(Model.Page - 1)" asp-route-pageSize="@Model.PageSize">
+                                Previous
+                            </a>
+                        </li>
+
+                        @for (int i = 1; i <= Model.TotalPages; i++)
+                        {
+                            <li class="page-item @(i == Model.Page ? "active" : "")">
+                                <a class="page-link" asp-action="UserList" asp-route-page="@i" asp-route-pageSize="@Model.PageSize">
+                                    @i
+                                </a>
+                            </li>
+                        }
+
+                        <li class="page-item @(Model.Page == Model.TotalPages ? "disabled" : "")">
+                            <a class="page-link" asp-action="UserList" asp-route-page="@(Model.Page + 1)" asp-route-pageSize="@Model.PageSize">
+                                Next
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            }
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-plus-circle"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">Get started by adding your first User</p>
+                <a asp-action="UserAddEdit" asp-controller="User" class="btn-add-first">
+                    Add Your First User
+                </a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+
+
+
+
+

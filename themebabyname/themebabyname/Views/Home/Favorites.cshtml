@@ -1,0 +1,88 @@
+﻿@model List<themebabyname.Areas.Admin.Models.BabyName>
+@{
+    ViewData["Title"] = "Your Favorite Names";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="container" style="padding-block-start:30px;">
+     <h2>My Favorites ❤️</h2> 
+    @if (Model != null && Model.Any())
+    {
+        <div class="name-cards-grid">
+            @foreach (var item in Model)
+            {
+                <div class="name-card" data-nameid="@item.NameId">
+                    <!-- Start filled, since these are already favorites -->
+                    <button class="favorite-button favorited" data-nameid="@item.NameId">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h3 class="name-card-title">@item.Name</h3>
+                    <p class="name-card-meaning">@item.Meaning</p>
+                    <div class="name-tags">
+                        <span class="name-tag tag-@item.GenderName">@item.GenderName</span>
+                        <span class="name-tag tag-@item.CategoryName">@item.CategoryName</span>
+                        <span class="name-tag tag-@item.Religion">@item.Religion</span>
+                        @if (item.CategoryList != null)
+                        {
+                            foreach (var c in item.CategoryList)
+                            {
+                                <span class="name-tag tag-@c">@c</span>
+                            }
+                        }
+
+                        @if (item.ReligionList != null)
+                        {
+                            foreach (var r in item.ReligionList)
+                            {
+                                <span class="name-tag tag-@r">@r</span>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+
+        </div>
+    }
+    else
+    {
+        <p>No favorites yet.</p>
+    }
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+        const userId = @ViewBag.UserId;
+
+        // Toggle favorite (remove from list)
+        $(document).on("click", ".favorite-button", function () {
+            let btn = $(this);
+            let nameId = btn.data("nameid");
+
+            if (btn.hasClass("favorited")) {
+                // ✅ Remove favorite
+                $.ajax({
+                    url: `https://localhost:7205/api/FavoriteBabyName/${userId}/${nameId}`,
+                    type: "DELETE",
+                    success: function () {
+                        // Remove card from DOM with animation
+                        btn.closest(".name-card").fadeOut(300, function () {
+                            $(this).remove();
+
+                            // If no cards left, show "No favorites yet"
+                            if ($(".name-card").length === 0) {
+                                $(".name-cards-grid").replaceWith("<p>No favorites yet.</p>");
+                            }
+                        });
+                    },
+                    error: function (xhr) {
+                        console.error("Remove failed", xhr.responseText);
+                    }
+                });
+            }
+        });
+    </script>
+}

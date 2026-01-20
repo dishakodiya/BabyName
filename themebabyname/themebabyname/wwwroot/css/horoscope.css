@@ -1,0 +1,491 @@
+﻿/* Horoscope Page Styles - Matching Website Theme */
+
+/* Horoscope Form Card */
+.horoscope-form-card {
+    background: #fff;
+    border-radius: .8rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 32px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+
+.horoscope-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+}
+
+.select-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.form-select {
+    width: 100%;
+    padding: 12px 16px;
+    padding-right: 3rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #374151;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease;
+    appearance: none;
+    cursor: pointer;
+}
+
+    .form-select:focus {
+        border-color: #ef4444;
+        background: #fff;
+        box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+    }
+
+    .form-select:hover {
+        border-color: #d1d5db;
+        background: #fff;
+    }
+
+.select-arrow {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #6b7280;
+    transition: transform 0.2s ease;
+}
+
+.select-wrapper:hover .select-arrow {
+    color: #374151;
+}
+
+.sign-option {
+    padding: 8px;
+    font-weight: 500;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.btn-get-horoscope {
+    background-color: #ef4444;
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 32px;
+    border-radius: 0.75rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    min-width: 200px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+    .btn-get-horoscope:hover:not(:disabled) {
+        background-color: #dc2626;
+        transform: translateY(-1px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    .btn-get-horoscope:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+.btn-text {
+    transition: opacity 0.2s ease;
+}
+
+.btn-loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+    .btn-loader.hidden {
+        display: none;
+    }
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Results Section */
+.results-section {
+    margin-top: 32px;
+}
+
+.result-header {
+    margin-bottom: 24px;
+}
+
+.result-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #ef4444;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    letter-spacing: -0.025em;
+}
+
+    .result-title i {
+        font-size: 1.5rem;
+    }
+
+.horoscope-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Horoscope Reading Card */
+.horoscope-reading-card {
+    background: #fff;
+    border-radius: .8rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 32px;
+    border-left: 4px solid #ef4444;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.reading-icon {
+    background-color: #fef2f2;
+    padding: 12px;
+    border-radius: 50%;
+    color: #ef4444;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.reading-content {
+    flex: 1;
+}
+
+.reading-text {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: #374151;
+    margin: 0;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Details Grid */
+.horoscope-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.detail-card {
+    background: #fff;
+    border-radius: .8rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .detail-card:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+.detail-icon {
+    background-color: #fef2f2;
+    padding: 12px;
+    border-radius: 50%;
+    color: #ef4444;
+    font-size: 1.125rem;
+    flex-shrink: 0;
+}
+
+.detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.detail-value {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #374151;
+}
+
+/* Raw Data Section */
+.raw-data-section {
+    margin-top: 8px;
+}
+
+.raw-data-details {
+    background: #fff;
+    border-radius: .8rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.raw-data-toggle {
+    background: #fff;
+    padding: 20px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #374151;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+    .raw-data-toggle:hover {
+        background: #f9fafb;
+        color: #ef4444;
+    }
+
+.raw-data-details[open] .raw-data-toggle {
+    border-bottom: 1px solid #f3f4f6;
+    background: #f9fafb;
+}
+
+.raw-data-content {
+    padding: 0;
+}
+
+.json-display {
+    background: #f8fafc;
+    padding: 24px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: #374151;
+    overflow-x: auto;
+    white-space: pre;
+    margin: 0;
+    border: none;
+}
+
+/* Zodiac Sign Specific Styling */
+.form-select option[value="aries"] {
+    background-color: rgba(239, 68, 68, 0.05);
+}
+
+.form-select option[value="taurus"] {
+    background-color: rgba(34, 197, 94, 0.05);
+}
+
+.form-select option[value="gemini"] {
+    background-color: rgba(251, 191, 36, 0.05);
+}
+
+.form-select option[value="cancer"] {
+    background-color: rgba(168, 85, 247, 0.05);
+}
+
+.form-select option[value="leo"] {
+    background-color: rgba(249, 115, 22, 0.05);
+}
+
+.form-select option[value="virgo"] {
+    background-color: rgba(34, 197, 94, 0.05);
+}
+
+.form-select option[value="libra"] {
+    background-color: rgba(236, 72, 153, 0.05);
+}
+
+.form-select option[value="scorpio"] {
+    background-color: rgba(147, 51, 234, 0.05);
+}
+
+.form-select option[value="sagittarius"] {
+    background-color: rgba(249, 115, 22, 0.05);
+}
+
+.form-select option[value="capricorn"] {
+    background-color: rgba(75, 85, 99, 0.05);
+}
+
+.form-select option[value="aquarius"] {
+    background-color: rgba(59, 130, 246, 0.05);
+}
+
+.form-select option[value="pisces"] {
+    background-color: rgba(168, 85, 247, 0.05);
+}
+
+/* Loading State */
+.horoscope-form.loading .form-select {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Focus States */
+.form-select:focus-visible {
+    outline: 2px solid #ef4444;
+    outline-offset: 2px;
+}
+
+.btn-get-horoscope:focus-visible {
+    outline: 2px solid #ef4444;
+    outline-offset: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .horoscope-form-card {
+        padding: 24px;
+        margin-left: -23px;
+        margin-right: -23px;
+        border-radius: 0;
+    }
+
+    .horoscope-reading-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .horoscope-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-card {
+        padding: 20px;
+    }
+
+    .btn-get-horoscope {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .result-title {
+        font-size: 1.5rem;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .form-select {
+        padding: 12px;
+        padding-right: 2.5rem;
+        font-size: 0.95rem;
+    }
+
+    .reading-text {
+        font-size: 1rem;
+    }
+}
+
+/* Animation for form elements */
+.form-select:focus,
+.btn-get-horoscope:hover {
+    animation: subtle-pulse 0.3s ease;
+}
+
+@keyframes subtle-pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.01);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Enhanced hover effects */
+.detail-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.horoscope-reading-card {
+    transition: transform 0.2s ease;
+}
+
+    .horoscope-reading-card:hover {
+        transform: translateY(-2px);
+    }
+
+/* Print styles */
+@media print {
+    .horoscope-form-card {
+        box-shadow: none;
+        border: 1px solid #e5e7eb;
+    }
+
+    .btn-get-horoscope {
+        display: none;
+    }
+
+    .raw-data-section {
+        display: none;
+    }
+}

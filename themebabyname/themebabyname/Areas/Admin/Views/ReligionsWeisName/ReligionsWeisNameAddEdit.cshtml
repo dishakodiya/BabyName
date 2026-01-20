@@ -1,0 +1,62 @@
+﻿@model themebabyname.Areas.Admin.Models.ReligionsWeisName
+
+@{
+    ViewData["Title"] = Model.ReligionsWeisNamesId == 0 ? "Add Religions Weis Name" : "Edit Religions Weis Name";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container">
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Link Baby Name to Religion with User Reference</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Form Card -->
+    <div class="admin-table-card">
+        <div style="padding: 40px;">
+            <form asp-action="ReligionsWeisNameAddEdit" method="post" class="category-form">
+                @Html.ValidationSummary(true, "", new { @class = "validation-summary" })
+
+                <input type="hidden" asp-for="ReligionsWeisNamesId" />
+                <input type="hidden" asp-for="Created" />
+
+                <div class="form-group">
+                    <label asp-for="ReligionId" class="form-label">Religion</label>
+                    <select asp-for="ReligionId" class="form-select" asp-items="ViewBag.ReligionList">
+                        <option value="">-- Select Religion --</option>
+                    </select>
+                    <span asp-validation-for="ReligionId" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="UserId" class="form-label">User</label>
+                    <select asp-for="UserId" class="form-select" asp-items="ViewBag.UserList">
+                        <option value="">-- Select User --</option>
+                    </select>
+                    <span asp-validation-for="UserId" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="NameId" class="form-label">Baby Name</label>
+                    <select asp-for="NameId" class="form-select" asp-items="ViewBag.BabyNameList">
+                        <option value="">-- Select Baby Name --</option>
+                    </select>
+                    <span asp-validation-for="NameId" class="field-validation-error"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Save</button>
+                    <a asp-action="ReligionsWeisNameList" class="btn-cancel">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

@@ -1,0 +1,195 @@
+﻿@model List<themebabyname.Areas.Admin.Models.BabyName>
+@{
+    ViewData["Title"] = "Find the Perfect Name";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2 class="page-title" style="margin-block-start:5px; margin-left:-15px;">
+        Find the Perfect Name
+    </h2>
+    <p class="page-description" style="margin-block-start:-10px; margin-left:-15px;">
+        Explore thousands of names and find one that you love.
+    </p>
+
+    <!-- Search & Filters -->
+    <form method="get" asp-controller="Home" asp-action="Index">
+        <div class="search-filter-section" style="margin-block-end:-15px; margin-block-start:-8px; margin-left:-20px; margin-right:-20px;">
+            <input type="text" name="searchName" placeholder="Search by name..." class="search-input" />
+
+            <select name="gender" class="search-select">
+                <option>All Genders</option>
+                <option value="Boy">Boy</option>
+                <option value="Girl">Girl</option>
+                <option value="Unisex">Unisex</option>
+            </select>
+
+            <select id="CategoryId" name="categoryId" class="search-select">
+                <option value="">Select Category</option>
+                @if (ViewBag.CategoryList != null)
+                {
+                    foreach (var item in ViewBag.CategoryList as SelectList)
+                    {
+                        <option value="@item.Value">@item.Text</option>
+                    }
+                }
+            </select>
+
+            <select id="ReligionId" name="religionId" class="search-select">
+                <option value="">Select Religion</option>
+                @if (ViewBag.ReligionList != null)
+                {
+                    foreach (var item in ViewBag.ReligionList as SelectList)
+                    {
+                        <option value="@item.Value">@item.Text</option>
+                    }
+                }
+            </select>
+
+            <button type="submit" class="btn-cancel">Search</button>
+        </div>
+    </form>
+
+    <!-- Name Cards -->
+    <div class="name-cards-grid" style="margin-left:-23px; margin-right:-20px;">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                <div class="name-card">
+                    <button class="favorite-button" data-nameid="@item.NameId">
+                        <i class="far fa-heart"></i>
+                    </button>
+
+                    <h3 class="name-card-title">@item.Name</h3>
+                    <p class="name-card-meaning">@item.Meaning</p>
+
+                    <div class="name-tags">
+                        <span class="name-tag tag-@item.GenderName">@item.GenderName</span>
+
+                        <span class="name-tag tag-@item.CategoryName">@item.CategoryName</span>
+
+                        <span class="name-tag tag-@item.Religion">@item.Religion</span>
+
+                        @if (item.CategoryList != null)
+                        {
+                            foreach (var c in item.CategoryList)
+                            {
+                                <span class="name-tag tag-@c">@c</span>
+                            }
+                        }
+
+                        @if (item.ReligionList != null)
+                        {
+                            foreach (var r in item.ReligionList)
+                            {
+                                <span class="name-tag tag-@r">@r</span>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-folder-open"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">No baby names found. Start by adding a new one.</p>
+                <a asp-action="BabyNameAddEdit" class="btn-add-first">
+                    Add Your First
+                </a>
+            </div>
+        }
+    </div>
+
+
+
+
+
+
+    @* <div class="name-cards-grid" style="margin-left:-23px; margin-right:-20px;">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                <div class="name-card">
+                    <button class="favorite-button" data-nameid="@item.NameId">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <h3 class="name-card-title">@item.Name</h3>
+                    <p class="name-card-meaning">@item.Meaning</p>
+                    <div class="name-tags">
+                        <span class="name-tag tag-@item.GenderName">@item.GenderName</span>
+                        <span class="name-tag tag-@item.CategoryName">@item.CategoryName</span>
+                        <span class="name-tag tag-@item.Religion">@item.Religion</span>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-folder-open"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">No baby names found. Start by adding a new one.</p>
+                <a asp-action="BabyNameAddEdit" class="btn-add-first">
+                    Add Your First
+                </a>
+            </div>
+        }
+    </div> *@
+</div>
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- make sure jQuery is loaded -->
+
+    <script>
+        const userId = @ViewBag.UserId;  
+
+        // Toggle favorite
+        $(document).on("click", ".favorite-button", function () {
+            let btn = $(this);
+            let nameId = btn.data("nameid");
+
+            if (btn.hasClass("favorited")) {
+                // Remove favorite
+                $.ajax({
+                    url: `https://localhost:7205/api/FavoriteBabyName/${userId}/${nameId}`,
+                    type: "DELETE",
+                    success: function () {
+                        btn.removeClass("favorited");
+                        btn.find("i").removeClass("fas").addClass("far"); // change to empty heart
+                    },
+                    error: function (xhr) {
+                        console.error("Remove failed", xhr.responseText);
+                    }
+                });
+            } else {
+                // Add favorite
+                $.post(`https://localhost:7205/api/FavoriteBabyName/${userId}/${nameId}`)
+                    .done(function () {
+                        btn.addClass("favorited");
+                        btn.find("i").removeClass("far").addClass("fas"); // solid heart
+                    })
+                    .fail(function (xhr) {
+                        console.error("Add failed", xhr.responseText);
+                    });
+            }
+        });
+
+        // Fill hearts for already-favorited names on load
+        $(document).ready(function () {
+            $.get(`https://localhost:7205/api/FavoriteBabyName/${userId}`, function (favorites) {
+                favorites.forEach(fav => {
+                    $(`.favorite-button[data-nameid='${fav.nameId}']`)
+                        .addClass("favorited")
+                        .find("i").removeClass("far").addClass("fas");
+                });
+            });
+        });
+    </script>
+} 

@@ -1,0 +1,68 @@
+﻿@model themebabyname.Areas.Admin.Models.User
+
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+<div class="login-container">
+    <!-- using same wrapper to center the form -->
+    <div class="login-wrapper">
+        <div class="login-card">
+
+            <div class="form-header">
+                <h2 class="form-title">@ViewData["Title"]</h2>
+                <p class="form-subtitle">Manage and update User information</p>
+            </div>
+
+            <!-- Validation Summary -->
+            @Html.ValidationSummary(true, "", new { @class = "error-message" })
+
+            <form asp-action="UserAddEdit" asp-controller="Login" method="post" class="login-form">
+
+                <input type="hidden" name="UserId" value="@(Model.UserId ?? 0)" />
+                <input type="hidden" name="Created" value="@Model.Created?.ToString("yyyy-MM-dd")" />
+
+                <!-- UserName -->
+                <div class="form-group">
+                    <label asp-for="UserName" class="form-label"></label>
+                    <div class="input-wrapper">
+                        <input asp-for="UserName" class="form-input" placeholder="Enter User Name" />
+                    </div>
+                    <span asp-validation-for="UserName" class="field-validation-error"></span>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label asp-for="Password" class="form-label"></label>
+                    <div class="input-wrapper">
+                        <input asp-for="Password" class="form-input" placeholder="Enter Password" type="password" />
+                    </div>
+                    <span asp-validation-for="Password" class="field-validation-error"></span>
+                </div>
+
+                <!-- Role (default user) -->
+                <input type="hidden" name="Role" value="user" />
+
+                <br />
+                <button type="submit" class="submit-btn">Save</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .error-message {
+        color: red;
+        margin-bottom: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .btn-cancel {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ddd;
+        border-radius: 5px;
+        text-decoration: none;
+        color: black;
+        font-weight: 500;
+    }
+</style>

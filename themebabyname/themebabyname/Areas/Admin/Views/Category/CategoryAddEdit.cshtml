@@ -1,0 +1,54 @@
+﻿@model themebabyname.Areas.Admin.Models.Category 
+ @{
+    ViewData["Title"] = Model.CategoryId == 0 ? "Add Category" : "Edit Category";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+} 
+<div class="container">
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage and organize your baby name categories</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="admin-table-card">
+        <div style="padding:40px;">
+        <form asp-action="CategoryAddEdit" method="post" class="category-form">
+            @Html.ValidationSummary(true, "", new { @class = "validation-summary" })
+            <input type="hidden" asp-for="CategoryId" />
+            <input type="hidden" asp-for="Created" />
+
+            <div class="form-group">
+                <label asp-for="CategoryName" class="form-label"></label>
+                <input asp-for="CategoryName" class="form-input" placeholder="Enter category name" />
+                <span asp-validation-for="CategoryName" class="field-validation-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="UserId" class="form-label">User</label>
+                <select asp-for="UserId" class="form-select" asp-items="ViewBag.UserList">
+                    <option value="">-- Select User --</option>
+                </select>
+                <span asp-validation-for="UserId" class="field-validation-error"></span>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-save">Save</button>
+                <a asp-action="CategorieList" class="btn-cancel">Cancel</a>
+            </div>
+        </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
+
+

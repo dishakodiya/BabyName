@@ -1,0 +1,95 @@
+﻿
+
+@model IEnumerable<themebabyname.Areas.Admin.Models.CategorieWeisName>
+
+@{
+    ViewData["Title"] = "Categorie Weis Name List";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container">
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-modern">
+            <i class="fas fa-exclamation-circle"></i>
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-modern">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage and organize Categorie Weis Names in the system</p>
+            </div>
+            <a asp-action="CategorieWeisNameAddEdit" class="btn-add-new">
+                <i class="fas fa-plus"></i>
+                Add New Entry
+            </a>
+        </div>
+    </div>
+
+    <!-- Table Section -->
+    <div class="admin-table-card">
+        @if (Model != null && Model.Any())
+        {
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Category Name</th>
+                            <th>User Name</th>
+                            <th>Baby Name</th>
+                            <th>Created</th>
+                            <th>Modified</th>
+                            <th class="actions-column">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="name-column">@item.CategoryName</td>
+                                <td class="name-column">@item.Name</td>
+                                <td class="user-column">@item.UserName</td>
+                                <td class="date-column">@item.Created?.ToString("yyyy-MM-dd")</td>
+                                <td class="date-column">@item.Modified?.ToString("yyyy-MM-dd")</td>
+                                <td class="actions-column">
+                                    <div class="action-buttons">
+                                        <a asp-action="CategorieWeisNameAddEdit" asp-route-id="@item.CategorieWeisNamesId" class="btn-edit">
+                                            <i class="fas fa-edit"></i> Edit
+                                        </a>
+                                        <a asp-action="CategorieWeisNameDelete" asp-route-id="@item.CategorieWeisNamesId" class="btn-delete">
+                                            <i class="fas fa-trash"></i> Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-list"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">No data found. Add your first category weis name.</p>
+                <a asp-action="CategorieWeisNameAddEdit" class="btn-add-first">
+                    Add Entry
+                </a>
+            </div>
+        }
+    </div>
+</div>

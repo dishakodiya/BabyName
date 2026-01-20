@@ -1,0 +1,97 @@
+﻿
+@model List<themebabyname.Areas.Admin.Models.Religion>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Religion List";
+}
+
+<div class="container">
+    @TempData["res"];
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-modern">
+            <i class="fas fa-exclamation-circle"></i>
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-modern">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card ">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage and organize religions in the system</p>
+            </div>
+            <a asp-action="ReligionAddEdit" asp-controller="Religion" class="btn-add-new">
+                <i class="fas fa-plus"></i>
+                Add New Religion
+            </a>
+        </div>
+    </div>
+
+    <!-- Table Section -->
+    <div class="admin-table-card">
+        @if (Model != null && Model.Any())
+        {
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Religion ID</th>
+                            <th>Religion Name</th>
+                            <th>User Name</th>
+                            <th>Created</th>
+                            <th>Modified</th>
+                            <th class="actions-column">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="id-column">@item.ReligionId</td>
+                                <td class="name-column" style="color:dimgrey;">@item.ReligionName</td>
+                                <td class="user-column">@item.UserName</td>
+                                <td class="date-column">@item.Created?.ToShortDateString()</td>
+                                <td class="date-column">@(item.Modified?.ToShortDateString() ?? "-")</td>
+                                <td class="actions-column">
+                                    <div class="action-buttons">
+                                        <a asp-action="ReligionAddEdit" asp-route-id="@item.ReligionId" class="btn-edit">
+                                            <i class="fas fa-edit"></i>
+                                            Edit
+                                        </a>
+                                        <a asp-action="Delete" asp-route-id="@item.ReligionId" class="btn-delete">
+                                            <i class="fas fa-trash"></i>
+                                            Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-plus-circle"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">Get started by adding your first religion entry.</p>
+                <a asp-action="ReligionAddEdit" asp-controller="Religion" class="btn-add-first">
+                    Add Your First Religion
+                </a>
+            </div>
+        }
+    </div>
+</div>

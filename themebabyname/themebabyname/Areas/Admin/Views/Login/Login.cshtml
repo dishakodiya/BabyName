@@ -1,0 +1,49 @@
+﻿@model List<User>
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+<body>
+    <div class="login-container">
+        <div class="login-wrapper">
+            <div class="login-card">
+                <div class="form-header">
+                    <h2 class="form-title">Welcome Back</h2>
+                    <p class="form-subtitle">Sign in to your account</p>
+                </div>
+
+                <form method="post" class="login-form">
+                    <!-- Username -->
+                    <div class="form-group">
+                        <label class="form-label">Username</label>
+                        <div class="input-wrapper">
+                            <input type="text" class="form-input" placeholder="Enter UserName" name="Username" required />
+                        </div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <div class="input-wrapper">
+                            <input type="password" class="form-input" placeholder="Enter Password" name="Password" required />
+                        </div>
+
+                    </div>
+
+                    <!-- Role Dropdown -->
+                    <div class="form-group">
+                        <label class="form-label">Role</label>
+                        <select class="form-input" name="Role" placeholder="Enter Roll" required>
+                            <option value="admin">Admin</option>
+                            <option value="user">User</option>
+                        </select>
+                    </div>
+
+                    <br />
+                    <button type="submit"  class="submit-btn">Login</button>
+                </form>
+            </div>
+        </div>
+     </div>
+</body>
+
+
+

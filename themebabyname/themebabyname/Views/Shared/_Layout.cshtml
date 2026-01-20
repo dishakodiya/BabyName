@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+   
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - BabyName Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BabyName Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    @* <link rel="stylesheet" href="~/css/horoscope.css" /> *@
+
+    @* <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> *@
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    @*  @if (Context.Session.GetString("Role") == "Admin")
+    {
+        <a asp-area="Admin" asp-action="Index" asp-controller="Dashboard" class="btn-add-new"></a>
+
+    } *@
+
+
+</head>
+<body class="flex min-h-screen">
+    <div class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</div>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon-container">
+                <i class="fa fa-star logo-icon"></i> <!-- Use FontAwesome or similar -->
+            </div>
+            <div class="logo-text">BabyName Hub</div>
+            <div class="logo-tagline">Find the perfect name</div>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a asp-action="Index" asp-controller="Home" ><i class="fa fa-home"></i>Home</a></li>
+            <li><a asp-action="Favorites" asp-controller="Home"><i class="fa fa-heart"></i>Favorites</a></li>
+            <li><a asp-action="ZodiacSignList" asp-controller="ZodiacSign" ><i class="fa fa-trophy"></i>Zodiac Sign</a></li>
+            <li><a asp-action="Index" asp-controller="Horoscope"><i class="fa fa-moon"></i>Horoscope</a></li>
+            <li><a asp-action="Logout" asp-controller="Login"><i class="fa fa-sign-out-alt"></i>Logout</a></li>
+        </ul>
+    </div>
+
+    
+
+    <!-- Main Content Area - Now scrollable -->
+    <div class="main-content">
+        @RenderBody()
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.unobtrusive-ajax/3.2.6/jquery.unobtrusive-ajax.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+    </body>
+</html>

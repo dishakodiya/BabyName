@@ -1,0 +1,255 @@
+﻿@* @using System.Text.Json
+@model Dictionary<string, object>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+}
+@{
+    ViewData["Title"] = "Horoscope";
+
+    var signs = new[]
+    {
+        "aries","taurus","gemini","cancer","leo","virgo",
+        "libra","scorpio","sagittarius","capricorn","aquarius","pisces"
+    };
+    // var days = new[] { "today", "tomorrow", "yesterday" 
+     // var days = "today";
+
+}
+
+<h2>Horoscope</h2>
+
+<form asp-action="Index" method="post">
+    <label>Zodiac Sign:</label>
+    <select name="sign" required>
+        <option value="">-- Select --</option>
+        @foreach (var s in signs)
+        {
+            <option value="@s">@s</option>
+        }
+    </select> *@
+
+    @* <label>Day:</label>
+    <select name="day">
+        @foreach (var d in days)
+        {
+            <option value="@d">@d</option>
+        }
+    </select> *@
+@* 
+    <button type="submit">Get Horoscope</button>
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
+
+@if (Model != null)
+{
+    <h3>Result</h3>
+    <pre>@JsonSerializer.Serialize(Model, new JsonSerializerOptions { WriteIndented = true })</pre>
+} *@
+
+
+
+@using System.Text.Json
+@model Dictionary<string, object>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Horoscope";
+
+    var signs = new[]
+    {
+        "aries","taurus","gemini","cancer","leo","virgo",
+        "libra","scorpio","sagittarius","capricorn","aquarius","pisces"
+    };
+}
+
+<link rel="stylesheet" href="~/css/horoscope.css" />
+@* <!-- Header Section -->
+<div class="admin-header-card ">
+    <div class="header-content">
+        <div class="header-text">
+            <h2 class="page-title">@ViewData["Title"]</h2>
+            <p class="page-description">Discover what the stars have in store for you</p>
+        </div>
+    </div>
+</div>
+
+<div class="admin-table-card">
+    <div style="padding: 40px;">
+        <form asp-action="UserAddEdit" method="post" class="category-form">
+            @Html.ValidationSummary(true, "", new { @class = "text-denger" })
+
+            <input type="hidden" name="UserId" value="@(Model.UserId ?? 0)" />
+            <input type="hidden" name="Created" value="@Model.Created?.ToString("yyyy-MM-dd")" />
+
+            <div class="form-group">
+                <label asp-for="UserName" class="form-label"></label>
+                <input asp-for="UserName" class="form-input" placeholder="Enter User name" />
+                <span asp-validation-for="UserName" class="field-validation-error"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Password" class="form-label"></label>
+                <input asp-for="Password" class="form-input" placeholder="Enter Password" />
+                <span asp-validation-for="Password" class="field-validation-error"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Role" class="form-label"></label>
+                <input asp-for="Role" class="form-input" placeholder="Enter User Role" />
+                <span asp-validation-for="Role" class="field-validation-error"></span>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-save">Save</button>
+                <a asp-action="UserList" class="btn-cancel">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div> *@
+@* <div class="main-content"> *@
+<div class="container">
+        <!-- Header Card -->
+        <div class="admin-header-card">
+            <div class="header-content">
+                <div class="header-text">
+                    <h2 class="page-title">Horoscope</h2>
+                    <p class="page-description">Discover what the stars have in store for you</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Horoscope Form Card -->
+        @* <div class="horoscope-form-card"> *@
+    <div class="admin-table-card">
+
+    <form asp-action="Index" method="post" class="category-form">
+                <div class="form-group" style="padding:30px;">
+                    <label for="sign" class="form-label">Select Your Zodiac Sign</label>
+                    <div class="select-wrapper">
+                        <select name="sign" id="sign" class="form-select" required>
+                            <option value="">-- Choose Your Sign --</option>
+                            @foreach (var s in signs)
+                            {
+                                <option value="@s" class="sign-option">
+                                    @(char.ToUpper(s[0]) + s.Substring(1))
+                                </option>
+                            }
+                        </select>
+                        <div class="select-arrow">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions" style="display:flex; align-items:center; justify-content:center; gap:8px; margin-block-end:20px;">
+                    <button type="submit" class="btn-get-horoscope">
+                        <i class="fas fa-star"></i>
+                        <span class="btn-text">Get My Horoscope</span>
+                        <div class="btn-loader hidden">
+                            <div class="spinner"></div>
+                        </div>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Error Message -->
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert-modern alert-danger">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span>@ViewBag.Error</span>
+            </div>
+        }
+
+        <!-- Results Section -->
+        @if (Model != null)
+        {
+            <div class="results-section">
+                <div class="result-header">
+                    <h3 class="result-title">
+                        <i class="fas fa-crystal-ball"></i>
+                        Your Horoscope Reading
+                    </h3>
+                </div>
+
+                <div class="horoscope-content">
+                    @if (Model.ContainsKey("horoscope"))
+                    {
+                        <div class="horoscope-reading-card">
+                            <div class="reading-icon">
+                                <i class="fas fa-sparkles"></i>
+                            </div>
+                            <div class="reading-content">
+                                <p class="reading-text">@Model["horoscope"]</p>
+                            </div>
+                        </div>
+                    }
+
+                    <div class="horoscope-details-grid">
+                        @if (Model.ContainsKey("sign"))
+                        {
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <i class="fas fa-star-of-david"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Zodiac Sign</span>
+                                    <span class="detail-value">@(char.ToUpper(Model["sign"].ToString()[0]) + Model["sign"].ToString().Substring(1))</span>
+                                </div>
+                            </div>
+                        }
+
+                        @if (Model.ContainsKey("date"))
+                        {
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Reading Date</span>
+                                    <span class="detail-value">@Model["date"]</span>
+                                </div>
+                            </div>
+                        }
+                    </div>
+
+                    <!-- Raw Data Section -->
+                    <div class="raw-data-section">
+                        <details class="raw-data-details">
+                            <summary class="raw-data-toggle">
+                                <i class="fas fa-code"></i>
+                                View Technical Details
+                            </summary>
+                            <div class="raw-data-content">
+                                <pre class="json-display">@JsonSerializer.Serialize(Model, new JsonSerializerOptions { WriteIndented = true })</pre>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        }
+ </div> 
+@* </div> *@
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.querySelector('.horoscope-form');
+        const button = form.querySelector('.btn-get-horoscope');
+        const btnText = button.querySelector('.btn-text');
+        const btnLoader = button.querySelector('.btn-loader');
+
+        form.addEventListener('submit', function() {
+            button.disabled = true;
+            btnText.style.opacity = '0';
+            btnLoader.classList.remove('hidden');
+
+            setTimeout(() => {
+                btnText.textContent = 'Getting Reading...';
+                btnText.style.opacity = '1';
+            }, 200);
+        });
+    });
+</script>

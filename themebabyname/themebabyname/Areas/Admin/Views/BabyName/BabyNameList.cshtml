@@ -1,0 +1,223 @@
+﻿@* 
+
+@model List<themebabyname.Areas.Admin.Models.BabyName>
+
+@{
+    ViewData["Title"] = "Baby Name List";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container">
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-modern">
+            <i class="fas fa-exclamation-circle"></i>
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-modern">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card" >
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage all baby names and their meanings</p>
+            </div>
+            <a asp-action="BabyNameAddEdit" asp-controller="BabyName" class="btn-add-new">
+                <i class="fas fa-plus"></i>
+                Add New Baby Name
+            </a>
+        </div>
+    </div>
+
+    <!-- Table Section -->
+    <div class="admin-table-card">
+        @if (Model != null && Model.Any())
+        {
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Meaning</th>
+                            <th>Gender</th>
+                            <th>Religion</th>
+                            <th>Category</th>
+                            <th>User</th>
+                            <th>Created</th>
+                            <th>Modified</th>
+                            <th class="actions-column">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="name-column">@item.Name</td>
+                                <td class="user-column">@item.Meaning</td>
+                                <td class="name-column">@item.GenderName</td>
+                                <td class="user-column">@item.Religion</td>
+                                <td class="user-column">@item.CategoryName</td>
+                                <td class="user-column">@item.UserName</td>
+                                <td class="date-column">@item.Created?.ToShortDateString()</td>
+                                <td class="date-column">@item.Modified?.ToShortDateString()</td>
+                                <td class="actions-column">
+                                    <div class="action-buttons">
+                                        <a asp-action="BabyNameAddEdit" asp-route-id="@item.NameId" class="btn-edit">
+                                            <i class="fas fa-edit"></i>
+                                            Edit
+                                        </a>
+                                        <a href="/Admin/BabyName/BabyNameDelete/@item.NameId"
+                                           class="btn-delete btn-danger"
+                                           data-id="@item.NameId"
+                                           data-name="@item.Name">
+                                            <i class="fas fa-trash"></i> Delete
+                                        </a>
+
+                                    </div>
+                                </td>
+                            </tr>
+
+
+
+                           
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-folder-open"></i>
+                </div>
+                <h3 class="empty-title">@ViewData["Title"]</h3>
+                <p class="empty-description">No baby names found. Start by adding a new one.</p>
+                <a asp-action="BabyNameAddEdit" class="btn-add-first">
+                    Add Your First
+                </a>
+            </div>
+        }
+    </div>
+</div>
+ *@
+
+
+
+@model List<themebabyname.Areas.Admin.Models.BabyName>
+
+@{
+    ViewData["Title"] = "Baby Name List";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container">
+    @if (TempData["ErrorMessage"] != null)
+    {
+            <div class="alert alert-danger alert-modern">
+                <i class="fas fa-exclamation-circle"></i>
+                @TempData["ErrorMessage"]
+            </div>
+    }
+    @if (TempData["SuccessMessage"] != null)
+    {
+            <div class="alert alert-success alert-modern">
+                <i class="fas fa-check-circle"></i>
+                @TempData["SuccessMessage"]
+            </div>
+    }
+
+    <!-- Header Section -->
+    <div class="admin-header-card">
+        <div class="header-content">
+            <div class="header-text">
+                <h2 class="page-title">@ViewData["Title"]</h2>
+                <p class="page-description">Manage all baby names and their meanings</p>
+            </div>
+            <a asp-action="BabyNameAddEdit" asp-controller="BabyName" class="btn-add-new">
+                <i class="fas fa-plus"></i>
+                Add New Baby Name
+            </a>
+        </div>
+    </div>
+
+
+
+        <div class="admin-table-card">
+            @if (Model != null && Model.Any())
+            {
+                <div class="table-responsive">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Meaning</th>
+                                <th>Gender</th>
+                                <th>Religion</th>
+                                @* <th>Other Religions</th> *@
+                                <th>Category</th>
+                                @* <th>Other Categories</th> *@
+                                <th>User</th>
+                                <th>Created</th>
+                                <th>Modified</th>
+                                <th class="actions-column">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="name-column">@item.Name</td>
+                                    <td class="user-column">@item.Meaning</td>
+                                    <td class="name-column">@item.GenderName</td>
+
+                                <td class="user-column">
+                                    @item.Religion
+
+                                    @if (item.ReligionList != null && item.ReligionList.Any())
+                                    {
+                                        string others = string.Join(", ", item.ReligionList);
+                                        <span style="color:#777;">, @others</span>
+                                    }
+                                </td>
+
+                                <td class="user-column">
+                                    @item.CategoryName
+
+                                    @if (item.CategoryList != null && item.CategoryList.Any())
+                                    {
+                                        string others = string.Join(", ", item.CategoryList);
+                                        <span style="color:#777;">, @others</span>
+                                    }
+                                </td>
+                                    <td class="user-column">@item.UserName</td>
+                                    <td class="date-column">@item.Created?.ToShortDateString()</td>
+                                    <td class="date-column">@item.Modified?.ToShortDateString()</td>
+                                    <td class="actions-column">
+                                        <div class="action-buttons">
+                                            <a asp-action="BabyNameAddEdit" asp-route-id="@item.NameId" class="btn-edit">
+                                                <i class="fas fa-edit"></i> Edit
+                                            </a>
+                                            <a href="/Admin/BabyName/BabyNameDelete/@item.NameId"
+                                               class="btn-delete btn-danger"
+                                               data-id="@item.NameId"
+                                               data-name="@item.Name">
+                                                <i class="fas fa-trash"></i> Delete
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+</div>

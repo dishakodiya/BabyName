@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - themebabyname</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebApplication1.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+
+</head>
+<body class="flex min-h-screen">
+    <div class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</div>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon-container">
+                <i class="fa fa-star logo-icon"></i> <!-- Use FontAwesome or similar -->
+            </div>
+            <div class="logo-text">BabyName Hub</div>
+            <div class="logo-tagline">Find the perfect name</div>
+        </div>
+        <ul class ="sidebar-nav">
+            <li><a asp-action="" asp-controller="" asp-area="Admin" style="font-size:18px;font-weight: 550;"><i class="fa"></i>Home</a>
+            <li><a asp-action="BabyNameList" asp-controller="BabyName" asp-area="Admin" style="font-size:18px;font-weight: 550;"><i class="fa"></i>Baby Name</a>
+            <li><a asp-action="UserList" asp-controller="User" asp-area="Admin" style="font-size:18px; font-weight: 550;"><i class="fa"></i>User</a></li>
+            <li><a asp-action="CategorieList" asp-controller="Category" asp-area="Admin" style="font-size:18px; font-weight: 550;"><i class="fa"></i>Category</a></li>
+            <li><a asp-action="ReligionList" asp-controller="Religion" asp-area="Admin" style="font-size:18px; font-weight: 550;"><i class="fa"></i>Religion</a></li>
+            <li><a asp-action="CategorieWeisNameList" asp-controller="CategorieWeisName" asp-area="Admin" style="font-size:18px; font-weight: 550;"><i class="fa"></i>Categorie Weis Name</a></li>
+            <li><a asp-action="ReligionsWeisNameList" asp-controller="ReligionsWeisName" asp-area="Admin" style="font-size:18px; font-weight: 550;"><i class="fa"></i>Religions Weis Name</a></li>
+            <li><a asp-action="Logout" asp-controller="Login" asp-area="" style="font-size:18px; font-weight: 550;"><i class="fa"></i>Logout</a></li>
+
+        </ul>
+    </div>    <!-- Main Content Area - Now scrollable -->
+    <div class="main-content">
+        @RenderBody()
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/lib/sweetalert/sweetalert.all.min.js"></script>
+    <script src="~/lib/sweetalert/myscript.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+
+    
+
+</body>
+</html>
